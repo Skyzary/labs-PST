@@ -1,0 +1,37 @@
+[
+  {
+    "sku": "NB-001",
+    "name": "Ноутбук ThinkPad X1",
+    "category": "Ноутбуки",
+    "price_in_kopecks": 5499900,
+    "quantity": 4
+  },
+  {
+    "sku": "KB-014",
+    "name": "Механічна клавіатура Keychron K2",
+    "category": "Периферія",
+    "price_in_kopecks": 389900,
+    "quantity": 12
+  },
+  {
+    "sku": "MS-008",
+    "name": "Миша Logitech MX Master 3S",
+    "category": "Периферія",
+    "price_in_kopecks": 429900,
+    "quantity": 9
+  },
+  {
+    "sku": "MN-003",
+    "name": "Монітор Dell UltraSharp 27\"",
+    "category": "Монітори",
+    "price_in_kopecks": 1850000,
+    "quantity": 6
+  },
+  {
+    "sku": "HD-021",
+    "name": "Навушники Sony WH-1000XM5",
+    "category": "Аудіо",
+    "price_in_kopecks": 1349900,
+    "quantity": 5
+  }
+]

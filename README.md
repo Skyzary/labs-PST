@@ -21,6 +21,7 @@
 | 3 | Лабораторна робота 3 | ✅ Виконано | [lab03](./Лаб%203) |
 | 4 | Лабораторна робота 4 | ✅ Виконано | [lab04](./Лаб%204) |
 | 5 | Лабораторна робота 5 | ✅ Виконано | [lab05](./Лаб%205) |
+| 6 | Лабораторна робота 6 | ✅ Виконано | [lab06](./Лаб%206) |
 
 ### Позначення статусів
 
@@ -50,6 +51,37 @@ labs/
     ├── menu.rb
     ├── main.rb
     └── README.md
+├── Лаб 4/
+│   ├── puzzles.rb
+│   ├── board.rb
+│   ├── game.rb
+│   ├── main.rb
+│   └── README.md
+├── Лаб 5/
+│   ├── validator.rb
+│   ├── expense.rb
+│   ├── storage.rb
+│   ├── tracker.rb
+│   ├── cli.rb
+│   ├── main.rb
+│   └── README.md
+└── Лаб 6/
+    ├── Gemfile
+    ├── Gemfile.lock
+    ├── README.md
+    ├── bin/
+    │   └── report.rb
+    ├── data/
+    │   └── products.json
+    └── lib/
+        ├── money_format.rb
+        ├── inventory.rb
+        ├── inventory/
+        │   ├── product.rb
+        │   ├── loader.rb
+        │   └── report.rb
+        └── shop/
+            └── product.rb
 ```
 
 Кожна лабораторна робота знаходиться в окремій директорії.
@@ -76,6 +108,14 @@ ruby task3_rock_paper_scissors.rb
 ```bash
 cd "Лаб 2"
 ruby cut_cake.rb
+```
+
+### Лабораторна робота 6
+
+```bash
+cd "Лаб 6"
+bundle install
+bundle exec ruby bin/report.rb
 ```
 
 ## 📝 Правила ведення репозиторію
