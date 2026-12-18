@@ -21,6 +21,11 @@
 | 3 | Лабораторна робота 3 | ✅ Виконано | [lab03](./Лаб%203) |
 | 4 | Лабораторна робота 4 | ✅ Виконано | [lab04](./Лаб%204) |
 | 5 | Лабораторна робота 5 | ✅ Виконано | [lab05](./Лаб%205) |
+| 6 | Лабораторна робота 6 | ✅ Виконано | [lab06](./Лаб%206) |
+| 7 | Лабораторна робота 7 (Аналіз студентів CSV) | ✅ Виконано | [lab07](./Лаб%207) |
+| 8 | Лабораторна робота 8 (Обробка замовлень) | ✅ Виконано | [lab08](./Лаб%208) |
+| 9 | Лабораторна робота 9 (Валідація користувача) | ✅ Виконано | [lab09](./Лаб%209) |
+| 10 | Лабораторна робота 10 (EventBus) | ✅ Виконано | [lab10](./Лаб%2010) |
 
 ### Позначення статусів
 
@@ -48,6 +53,55 @@ labs/
     ├── statistics.rb
     ├── game.rb
     ├── menu.rb
+    ├── main.rb
+    └── README.md
+├── Лаб 4/
+│   ├── puzzles.rb
+│   ├── board.rb
+│   ├── game.rb
+│   ├── main.rb
+│   └── README.md
+├── Лаб 5/
+│   ├── validator.rb
+│   ├── expense.rb
+│   ├── storage.rb
+│   ├── tracker.rb
+│   ├── cli.rb
+│   ├── main.rb
+│   └── README.md
+└── Лаб 6/
+    ├── Gemfile
+    ├── Gemfile.lock
+    ├── README.md
+    ├── bin/
+    │   └── report.rb
+    ├── data/
+    │   └── products.json
+    └── lib/
+        ├── money_format.rb
+        ├── inventory.rb
+        ├── inventory/
+        │   ├── product.rb
+        │   ├── loader.rb
+        │   └── report.rb
+        └── shop/
+            └── product.rb
+├── Лаб 7/
+│   ├── students.csv
+│   ├── student_analyzer.rb
+│   ├── cli.rb
+│   ├── main.rb
+│   └── README.md
+├── Лаб 8/
+│   ├── order_processor.rb
+│   ├── main.rb
+│   └── README.md
+├── Лаб 9/
+│   ├── validator.rb
+│   ├── main.rb
+│   └── README.md
+└── Лаб 10/
+    ├── event_bus.rb
     ├── main.rb
     └── README.md
 ```
@@ -78,6 +132,14 @@ cd "Лаб 2"
 ruby cut_cake.rb
 ```
 
+### Лабораторна робота 6
+
+```bash
+cd "Лаб 6"
+bundle install
+bundle exec ruby bin/report.rb
+```
+
 ## 📝 Правила ведення репозиторію
 
 - Оновлюйте таблицю після змін у лабораторній роботі.
@@ -87,5 +149,5 @@ ruby cut_cake.rb
 
 ---
 
-**Останнє оновлення:** 19.10.2026
+**Останнє оновлення:** 18.12.2026
 
